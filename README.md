@@ -6,7 +6,7 @@ Currently, this database contains three basis set families, each with DZ, TZ, an
 
 Here is a table that outlines the basis set types. 
 
-| Folder | Basis sets | Core | ECP | Elements |
+| Folder | Basis sets | Core | Pseudopotential | Elements |
 |---|---|---|---|---|
 | `gth-cc/` | GTH-cc-pVXZ | GTH-HF-Rev | GTH-HF, PySCF `gth-hf-rev`, not in the files | H–Ar, As |
 | `ccpv-s/` | cc-pVnZ-s | all-e up to Ni, ECP from Cu | Stuttgart–Köln ECP10MDF for Cu–Se and ECP28MDF for Cd–Te, in the files | H, Li, B–F, Na–Cl, Ni, Cu–Te |
