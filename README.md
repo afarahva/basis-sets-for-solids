@@ -8,9 +8,9 @@ Here is a table that outlines the basis set types.
 
 | Folder | Basis sets | Core | ECP | Elements |
 |---|---|---|---|---|
-| `gth-cc/` | GTH-cc-pVXZ | GTH-HF-Rev pp for every element | GTH-HF, PySCF `gth-hf-rev`, not in the files | H–Ar, As |
-| `ccpv-s/` | cc-pVnZ-s | all-electron up to Ni, ECP from Cu | Stuttgart–Köln ECP10MDF for Cu–Se and ECP28MDF for Cd–Te, in the files | H, Li, B–F, Na–Cl, Ni, Cu–Te |
-| `ccecp-s/` | ccECP cc-pVnZ-s | all-electron up to Ar, ECP from Ni | ccECP with 10 core electrons for Ni, Zn; 28 for Ga–Se, Cd; 46 for In–Te; in the files | H, Li, B–F, Na–Cl, Ni, Zn–Te (no Sn QZ) |
+| `gth-cc/` | GTH-cc-pVXZ | GTH-HF-Rev | GTH-HF, PySCF `gth-hf-rev`, not in the files | H–Ar, As |
+| `ccpv-s/` | cc-pVnZ-s | all-e up to Ni, ECP from Cu | Stuttgart–Köln ECP10MDF for Cu–Se and ECP28MDF for Cd–Te, in the files | H, Li, B–F, Na–Cl, Ni, Cu–Te |
+| `ccecp-s/` | ccECP cc-pVnZ-s | all-e up to Ar, ECP from Ni | ccECP-10 for Ni, Zn; ccECP-28 for Ga–Se, Cd; ccecp-46 for In–Te; in the files | H, Li, B–F, Na–Cl, Ni, Zn–Te (no Sn QZ) |
 
 Using PySCF you can load a basis with `pyscf.gto.basis.parse_nwchem.load(file, element)` and an ECP with `pyscf.gto.basis.parse_nwchem_ecp.load(file, element)`.
 
