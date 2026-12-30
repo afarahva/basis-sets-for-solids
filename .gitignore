@@ -1,0 +1,9 @@
+# Working folders that stay out of the public repo: basis optimization drivers and data,
+# the sources the ccecp-s files are built from, the Dunning cc-pVnZ-PP reference sets
+# and the CP2K ccGRB sets.
+basis_opt_*/
+ccecp/
+ccpp/
+ccpp_overrides/
+cp2k/
+.DS_Store
