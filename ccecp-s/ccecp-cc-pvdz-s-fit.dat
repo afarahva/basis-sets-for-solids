@@ -1204,7 +1204,8 @@ Se    F
 # AutoAux start  nauxao  269  13s,11p,10d,10f,9g,2h  cost 7.00e-05  (vj 7.0e-07, vk 4.8e-05, ej 4.4e-06, ek 4.9e-05, emp2 7.0e-05, t2ss 2.2e-06, t2os 1.1e-06, min-exp penalty 2.6e-72)
 # AuxOpt fitted  nauxao  241  10s,11p,10d,9f,7g,2h   cost 6.87e-06  (vj 2.4e-06, vk 4.7e-06, ej 6.4e-06, ek 6.9e-06, emp2 5.2e-06, t2ss 1.0e-08, t2os 3.3e-07, min-exp penalty 1.9e-56)
 # most diffuse exponent / minimum-exponent limit per l: s 4.42, p 1.84, d 1.84, f 2.33, g 2.95, h 3.21
-#BASIS SET: [10s11p10d9f7g2h]
+# 2026-12-30: pruned for solids, the two most diffuse shells dropped (P 0.0472957, D 0.0506870): fit overlap condition number in CdS 1.4e11 -> 2.1e7 at 100 % and 8.1e12 -> 3.8e8 at 94 % of the lattice constant; the unpruned set broke RSGDF MP2 in compressed CdS
+#BASIS SET: [10s10p9d9f7g2h]
 Cd    S
         46.5137627       1.0000000
 Cd    S
@@ -1245,8 +1246,6 @@ Cd    P
          0.1660902       1.0000000
 Cd    P
          0.0885689       1.0000000
-Cd    P
-         0.0472957       1.0000000
 Cd    D
         15.0541135       1.0000000
 Cd    D
@@ -1265,8 +1264,6 @@ Cd    D
          0.1796962       1.0000000
 Cd    D
          0.0954664       1.0000000
-Cd    D
-         0.0506870       1.0000000
 Cd    F
         16.7101460       1.0000000
 Cd    F
